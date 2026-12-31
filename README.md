@@ -1,16 +1,18 @@
-## Hi there 👋
+Olá! Eu sou o Vitor 
+Estudante de Analise Desenvolvimento de Sistema.
+Atualmente focado em desenvolvimento de software e programação.
 
-<!--
-**JESTER031/JESTER031** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Linguagem em estudo
+● Java
 
-Here are some ideas to get you started:
+OBJETIVOS;
+● Desenvolver projetos praticos.
+● Aprimorar minha logica de programação.
+● Evoluir no desenvolvimento Backend. 
+● Construir soluções através da tecnologia.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Contato 
+● GitHub: @JESTER031
+
+
+
